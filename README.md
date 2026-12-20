@@ -74,3 +74,9 @@ Kullanıcı tarafından çalışma sırasında girilir.
 Lana Kasha
 
 Üniversite veri tabanı yönetimi dersi projesi.
+
+### Proje Demo Videosu
+[YouTube Demo](https://youtu.be/czVLzeVFGmM)
+
+### Medium Yazısı
+[CHURN ANALYTICS - Proje Makalesi](https://medium.com/@240404963/python-ve-postgresql-ile-m%C3%BC%C5%9Fteri-kayb%C4%B1-tahmini-churn-analytics-542c9598a8b0)
